@@ -7,7 +7,7 @@ Za-ek framework - это простой и структурированный п
 
 Для запуска фреймворка достаточно следующего кода:
 
-`require $_SERVER["DOCUMENT_ROOT"]. '/zaek/lib/zaek/engine/cmain.php';`
-`$app = new \zaek\engine\CMain();`
-`$app->run();`
+require $_SERVER["DOCUMENT_ROOT"]. '/zaek/lib/zaek/engine/cmain.php'; 
+$app = new \zaek\engine\CMain();
+$app->run();
 
